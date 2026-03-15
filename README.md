@@ -1,0 +1,2 @@
+# powershellscript
+web-account lock 
